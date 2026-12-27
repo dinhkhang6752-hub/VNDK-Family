@@ -1,2 +1,0 @@
-﻿TypeName,Expected_L_mm,Expected_W_mm,Expected_H_Body_mm,Expected_Total_H_mm,Expected_Z_Min_mm,Tol_Dim_mm,Tol_H_mm,Expected_Connectors,Conn_Spec,Source_Catalogue
-MODEL_TYPE_01,3000,2000,2500,3200,0,3,10,4,"HydronicReturn:100:(0,-1,0)|HydronicSupply:100:(0,-1,0)|Sanitary:50:(0,0,-1)|Electrical:0:(-1,0,0)",TenFileCatalogue.pdf (p.01)
