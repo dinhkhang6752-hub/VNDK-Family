@@ -45,5 +45,5 @@ While the open-source **Community Edition (`Check Family`)** automates QA auditi
 
 ## How to Get VNDK Family Pro
 
-* Open a GitHub Issue on **[dinhkhang6752-hub/VNDK](https://github.com/dinhkhang6752-hub/VNDK-Family/issues)** with the title `[Pro Inquiry]` and your target equipment types.
+* Open a GitHub Issue on **[dinhkhang6752-hub/VNDK-Family](https://github.com/dinhkhang6752-hub/VNDK-Family/issues)** with the title `[Pro Inquiry]` and your target equipment types.
 * Or contact **Võ Ngọc Đình Khang (VNDK)** directly for a live 10-minute demo using your own PDF catalog.
