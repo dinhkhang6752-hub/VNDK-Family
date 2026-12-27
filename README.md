@@ -98,5 +98,5 @@ VNDK_Family/
 ## Contact & Commercial Inquiries
 
 Developed by **Võ Ngọc Đình Khang (VNDK)** — MEP/BIM Automation Engineer.
-* **GitHub:** [github.com/dinhkhang6752-hub/VNDK](https://github.com/dinhkhang6752-hub/VNDK)
+* **GitHub:** [github.com/dinhkhang6752-hub/VNDK](github.com/dinhkhang6752-hub/VNDK-Family)
 * **Pro License / Custom MEP Family Automation:** Open a GitHub Issue tagged `pro-inquiry` or contact directly via GitHub profile.
